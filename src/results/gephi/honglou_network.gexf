@@ -1,0 +1,619 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2025-11-23">
+    <creator>NetworkX 3.2.1</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="9" title="edge_type" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="type" type="string" />
+      <attribute id="1" title="role" type="string" />
+      <attribute id="2" title="degree" type="long" />
+      <attribute id="3" title="weighted_degree" type="long" />
+      <attribute id="4" title="degree_centrality" type="double" />
+      <attribute id="5" title="betweenness_centrality" type="double" />
+      <attribute id="6" title="closeness_centrality" type="double" />
+      <attribute id="7" title="eigenvector_centrality" type="double" />
+      <attribute id="8" title="is_target" type="long" />
+    </attributes>
+    <nodes>
+      <node id="宝玉" label="宝玉">
+        <attvalues>
+          <attvalue for="0" value="main" />
+          <attvalue for="1" value="公子" />
+          <attvalue for="2" value="19" />
+          <attvalue for="3" value="1263" />
+          <attvalue for="4" value="0.9500000000000001" />
+          <attvalue for="5" value="0.3894736842105263" />
+          <attvalue for="6" value="0.95" />
+          <attvalue for="7" value="0.6499896744327442" />
+          <attvalue for="8" value="1" />
+        </attvalues>
+      </node>
+      <node id="黛玉" label="黛玉">
+        <attvalues>
+          <attvalue for="0" value="main" />
+          <attvalue for="1" value="小姐" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="535" />
+          <attvalue for="4" value="0.55" />
+          <attvalue for="5" value="0.007894736842105263" />
+          <attvalue for="6" value="0.6685185185185185" />
+          <attvalue for="7" value="0.39752492836741066" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+      <node id="宝钗" label="宝钗">
+        <attvalues>
+          <attvalue for="0" value="main" />
+          <attvalue for="1" value="小姐" />
+          <attvalue for="2" value="8" />
+          <attvalue for="3" value="211" />
+          <attvalue for="4" value="0.4" />
+          <attvalue for="5" value="0.14736842105263157" />
+          <attvalue for="6" value="0.6016666666666666" />
+          <attvalue for="7" value="0.18402875486500456" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+      <node id="王熙凤" label="王熙凤">
+        <attvalues>
+          <attvalue for="0" value="main" />
+          <attvalue for="1" value="管家" />
+          <attvalue for="2" value="4" />
+          <attvalue for="3" value="54" />
+          <attvalue for="4" value="0.2" />
+          <attvalue for="5" value="0.031578947368421054" />
+          <attvalue for="6" value="0.5308823529411765" />
+          <attvalue for="7" value="0.039436909330614944" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+      <node id="贾母" label="贾母">
+        <attvalues>
+          <attvalue for="0" value="main" />
+          <attvalue for="1" value="长辈" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="498" />
+          <attvalue for="4" value="0.55" />
+          <attvalue for="5" value="0.06578947368421052" />
+          <attvalue for="6" value="0.6685185185185185" />
+          <attvalue for="7" value="0.4115212973911045" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+      <node id="王夫人" label="王夫人">
+        <attvalues>
+          <attvalue for="0" value="main" />
+          <attvalue for="1" value="长辈" />
+          <attvalue for="2" value="9" />
+          <attvalue for="3" value="277" />
+          <attvalue for="4" value="0.45" />
+          <attvalue for="5" value="0.25" />
+          <attvalue for="6" value="0.6224137931034482" />
+          <attvalue for="7" value="0.23412870516712997" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+      <node id="贾政" label="贾政">
+        <attvalues>
+          <attvalue for="0" value="main" />
+          <attvalue for="1" value="长辈" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="183" />
+          <attvalue for="4" value="0.25" />
+          <attvalue for="5" value="0.042105263157894736" />
+          <attvalue for="6" value="0.546969696969697" />
+          <attvalue for="7" value="0.19623507254464786" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+      <node id="袭人" label="袭人">
+        <attvalues>
+          <attvalue for="0" value="secondary" />
+          <attvalue for="1" value="丫鬟" />
+          <attvalue for="2" value="7" />
+          <attvalue for="3" value="326" />
+          <attvalue for="4" value="0.35000000000000003" />
+          <attvalue for="5" value="0.11052631578947368" />
+          <attvalue for="6" value="0.582258064516129" />
+          <attvalue for="7" value="0.32654105057876404" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+      <node id="晴雯" label="晴雯">
+        <attvalues>
+          <attvalue for="0" value="secondary" />
+          <attvalue for="1" value="丫鬟" />
+          <attvalue for="2" value="7" />
+          <attvalue for="3" value="77" />
+          <attvalue for="4" value="0.35000000000000003" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.582258064516129" />
+          <attvalue for="7" value="0.05320760134481893" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+      <node id="麝月" label="麝月">
+        <attvalues>
+          <attvalue for="0" value="secondary" />
+          <attvalue for="1" value="丫鬟" />
+          <attvalue for="2" value="7" />
+          <attvalue for="3" value="79" />
+          <attvalue for="4" value="0.35000000000000003" />
+          <attvalue for="5" value="0.02894736842105263" />
+          <attvalue for="6" value="0.582258064516129" />
+          <attvalue for="7" value="0.05898019724920746" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+      <node id="秋纹" label="秋纹">
+        <attvalues>
+          <attvalue for="0" value="secondary" />
+          <attvalue for="1" value="丫鬟" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="18" />
+          <attvalue for="4" value="0.25" />
+          <attvalue for="5" value="0.0017543859649122805" />
+          <attvalue for="6" value="0.546969696969697" />
+          <attvalue for="7" value="0.0032213579858077967" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+      <node id="碧痕" label="碧痕">
+        <attvalues>
+          <attvalue for="0" value="secondary" />
+          <attvalue for="1" value="丫鬟" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="17" />
+          <attvalue for="4" value="0.25" />
+          <attvalue for="5" value="0.07543859649122807" />
+          <attvalue for="6" value="0.546969696969697" />
+          <attvalue for="7" value="0.002046807623884985" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+      <node id="紫鹃" label="紫鹃">
+        <attvalues>
+          <attvalue for="0" value="secondary" />
+          <attvalue for="1" value="丫鬟" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="5" />
+          <attvalue for="4" value="0.1" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.5013888888888889" />
+          <attvalue for="7" value="0.0013151154483447278" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+      <node id="雪雁" label="雪雁">
+        <attvalues>
+          <attvalue for="0" value="secondary" />
+          <attvalue for="1" value="丫鬟" />
+          <attvalue for="2" value="4" />
+          <attvalue for="3" value="27" />
+          <attvalue for="4" value="0.2" />
+          <attvalue for="5" value="0.07368421052631578" />
+          <attvalue for="6" value="0.5308823529411765" />
+          <attvalue for="7" value="0.01813195808013842" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+      <node id="莺儿" label="莺儿">
+        <attvalues>
+          <attvalue for="0" value="secondary" />
+          <attvalue for="1" value="丫鬟" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0.1" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.5013888888888889" />
+          <attvalue for="7" value="0.015850565249619013" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+      <node id="平儿" label="平儿">
+        <attvalues>
+          <attvalue for="0" value="secondary" />
+          <attvalue for="1" value="丫鬟" />
+          <attvalue for="2" value="3" />
+          <attvalue for="3" value="32" />
+          <attvalue for="4" value="0.15000000000000002" />
+          <attvalue for="5" value="0.005263157894736842" />
+          <attvalue for="6" value="0.5157142857142857" />
+          <attvalue for="7" value="0.02437326659813038" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+      <node id="鸳鸯" label="鸳鸯">
+        <attvalues>
+          <attvalue for="0" value="secondary" />
+          <attvalue for="1" value="丫鬟" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="18" />
+          <attvalue for="4" value="0.25" />
+          <attvalue for="5" value="0.0017543859649122805" />
+          <attvalue for="6" value="0.546969696969697" />
+          <attvalue for="7" value="0.0032213579858077967" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+      <node id="金钏" label="金钏">
+        <attvalues>
+          <attvalue for="0" value="secondary" />
+          <attvalue for="1" value="丫鬟" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="7" />
+          <attvalue for="4" value="0.1" />
+          <attvalue for="5" value="0.17894736842105263" />
+          <attvalue for="6" value="0.5013888888888889" />
+          <attvalue for="7" value="0.0052539201210108286" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+      <node id="玉钏" label="玉钏">
+        <attvalues>
+          <attvalue for="0" value="secondary" />
+          <attvalue for="1" value="丫鬟" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="2.8377577051349395e-116" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+      <node id="探春" label="探春">
+        <attvalues>
+          <attvalue for="0" value="secondary" />
+          <attvalue for="1" value="小姐" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="93" />
+          <attvalue for="4" value="0.30000000000000004" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.5640625" />
+          <attvalue for="7" value="0.0620155915387731" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+      <node id="惜春" label="惜春">
+        <attvalues>
+          <attvalue for="0" value="secondary" />
+          <attvalue for="1" value="小姐" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="88" />
+          <attvalue for="4" value="0.30000000000000004" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.5640625" />
+          <attvalue for="7" value="0.05812249437511199" />
+          <attvalue for="8" value="0" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="宝玉" target="鸳鸯" id="0" label="宝玉-鸳鸯" weight="2" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝玉" target="黛玉" id="1" label="宝玉-黛玉" weight="251" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝玉" target="贾政" id="2" label="宝玉-贾政" weight="147" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝玉" target="探春" id="3" label="宝玉-探春" weight="29" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝玉" target="惜春" id="4" label="宝玉-惜春" weight="28" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝玉" target="贾母" id="5" label="宝玉-贾母" weight="248" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝玉" target="袭人" id="6" label="宝玉-袭人" weight="230" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝玉" target="王熙凤" id="7" label="宝玉-王熙凤" weight="16" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝玉" target="王夫人" id="8" label="宝玉-王夫人" weight="99" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝玉" target="雪雁" id="9" label="宝玉-雪雁" weight="3" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝玉" target="晴雯" id="10" label="宝玉-晴雯" weight="33" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝玉" target="麝月" id="11" label="宝玉-麝月" weight="41" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝玉" target="宝钗" id="12" label="宝玉-宝钗" weight="105" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝玉" target="平儿" id="13" label="宝玉-平儿" weight="14" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝玉" target="莺儿" id="14" label="宝玉-莺儿" weight="10" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝玉" target="金钏" id="15" label="宝玉-金钏" weight="3" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝玉" target="紫鹃" id="16" label="宝玉-紫鹃" weight="1" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝玉" target="秋纹" id="17" label="宝玉-秋纹" weight="2" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝玉" target="碧痕" id="18" label="宝玉-碧痕" weight="1" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="黛玉" target="贾母" id="19" label="黛玉-贾母" weight="50" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="黛玉" target="王熙凤" id="20" label="黛玉-王熙凤" weight="26" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="黛玉" target="王夫人" id="21" label="黛玉-王夫人" weight="50" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="黛玉" target="贾政" id="22" label="黛玉-贾政" weight="6" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="黛玉" target="雪雁" id="23" label="黛玉-雪雁" weight="16" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="黛玉" target="袭人" id="24" label="黛玉-袭人" weight="14" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="黛玉" target="探春" id="25" label="黛玉-探春" weight="22" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="黛玉" target="宝钗" id="26" label="黛玉-宝钗" weight="72" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="黛玉" target="惜春" id="27" label="黛玉-惜春" weight="18" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="黛玉" target="平儿" id="28" label="黛玉-平儿" weight="10" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝钗" target="莺儿" id="29" label="宝钗-莺儿" weight="12" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝钗" target="贾母" id="30" label="宝钗-贾母" weight="6" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝钗" target="王夫人" id="31" label="宝钗-王夫人" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝钗" target="王熙凤" id="32" label="宝钗-王熙凤" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝钗" target="探春" id="33" label="宝钗-探春" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="宝钗" target="惜春" id="34" label="宝钗-惜春" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="王熙凤" target="平儿" id="35" label="王熙凤-平儿" weight="8" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="贾母" target="王夫人" id="36" label="贾母-王夫人" weight="96" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="贾母" target="雪雁" id="37" label="贾母-雪雁" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="贾母" target="袭人" id="38" label="贾母-袭人" weight="52" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="贾母" target="惜春" id="39" label="贾母-惜春" weight="8" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="贾母" target="探春" id="40" label="贾母-探春" weight="8" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="贾母" target="贾政" id="41" label="贾母-贾政" weight="14" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="贾母" target="晴雯" id="42" label="贾母-晴雯" weight="6" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="贾母" target="麝月" id="43" label="贾母-麝月" weight="6" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="王夫人" target="贾政" id="44" label="王夫人-贾政" weight="12" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="王夫人" target="金钏" id="45" label="王夫人-金钏" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="王夫人" target="惜春" id="46" label="王夫人-惜春" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="王夫人" target="探春" id="47" label="王夫人-探春" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="王夫人" target="袭人" id="48" label="王夫人-袭人" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="贾政" target="袭人" id="49" label="贾政-袭人" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="袭人" target="晴雯" id="50" label="袭人-晴雯" weight="14" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="袭人" target="麝月" id="51" label="袭人-麝月" weight="8" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="晴雯" target="麝月" id="52" label="晴雯-麝月" weight="12" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="晴雯" target="鸳鸯" id="53" label="晴雯-鸳鸯" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="晴雯" target="秋纹" id="54" label="晴雯-秋纹" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="晴雯" target="碧痕" id="55" label="晴雯-碧痕" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="麝月" target="鸳鸯" id="56" label="麝月-鸳鸯" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="麝月" target="秋纹" id="57" label="麝月-秋纹" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="麝月" target="碧痕" id="58" label="麝月-碧痕" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="秋纹" target="鸳鸯" id="59" label="秋纹-鸳鸯" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="秋纹" target="碧痕" id="60" label="秋纹-碧痕" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="碧痕" target="鸳鸯" id="61" label="碧痕-鸳鸯" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="紫鹃" target="雪雁" id="62" label="紫鹃-雪雁" weight="4" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+      <edge source="探春" target="惜春" id="63" label="探春-惜春" weight="26" type="interaction">
+        <attvalues>
+          <attvalue for="9" value="interaction" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

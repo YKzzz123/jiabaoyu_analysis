@@ -1,0 +1,59 @@
+
+Gephi 使用指南 - 《红楼梦》社交网络分析
+
+1. 打开 Gephi
+   - 下载并安装 Gephi: https://gephi.org/
+   - 启动 Gephi
+
+2. 导入数据
+   - 方法1: 直接导入 GEXF 文件
+     * 文件 → 打开 → 选择 results/gephi/honglou_network.gexf
+
+   - 方法2: 分别导入节点和边
+     * 数据资料表 → 导入电子表格
+     * 先导入 nodes.csv，设置:
+       - 节点 Id 列: Id
+       - 节点 Label 列: Label
+     * 再导入 edges.csv，设置:
+       - 边 Source 列: Source
+       - 边 Target 列: Target
+
+3. 网络布局
+   - 在"布局"面板中选择布局算法:
+     * Force Atlas 2: 显示整体结构
+     * Fruchterman Reingold: 强调社区结构
+     * Yifan Hu: 快速布局，适合大型网络
+
+4. 节点样式设置
+   - 大小: 根据 Degree 或 Weighted_Degree
+   - 颜色: 根据 Type (main/secondary) 或 社区
+   - 标签: 显示角色名称
+
+5. 边样式设置
+   - 粗细: 根据 Weight (互动强度)
+   - 颜色: 根据 Edge_Type
+
+6. 统计分析
+   - 统计面板 → 运行网络指标计算:
+     * 平均度
+     * 网络直径
+     * 模块化 (社区检测)
+     * 图密度
+
+7. 过滤和筛选
+   - 使用过滤器面板:
+     * 按度中心性筛选重要节点
+     * 按权重筛选重要关系
+     * 按角色类型筛选
+
+8. 导出可视化结果
+   - 文件 → 导出 → SVG/PDF/PNG
+   - 调整分辨率后导出高质量图片
+
+推荐的分析步骤:
+1. 使用 Force Atlas 2 布局
+2. 节点大小按度中心性设置
+3. 节点颜色按角色类型设置
+4. 边粗细按权重设置
+5. 运行模块化算法检测社区
+6. 使用度中心性过滤器突出核心角色
